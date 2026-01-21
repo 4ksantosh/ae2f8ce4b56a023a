@@ -1,0 +1,211 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.02,0:00:02.60,Default,,0,0,0,,[thud]
+Dialogue: 0,0:00:04.52,0:00:06.48,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:00:07.56,0:00:09.44,Default,,0,0,0,,[evil laugh]
+Dialogue: 0,0:00:15.36,0:00:18.70,Default,,0,0,0,,Ahhh...
+Dialogue: 0,0:00:18.74,0:00:20.87,Default,,0,0,0,,[announcer] The winner
+Dialogue: 0,0:00:20.91,0:00:24.46,Default,,0,0,0,,the great, the mighty,
+Dialogue: 0,0:00:24.50,0:00:26.96,Default,,0,0,0,,[crowd chant] Megatron!
+Dialogue: 0,0:00:27.67,0:00:29.96,Default,,0,0,0,,[crowd] Megatron!
+Dialogue: 0,0:00:30.00,0:00:32.79,Default,,0,0,0,,A gladiator stands alone
+Dialogue: 0,0:00:32.84,0:00:34.68,Default,,0,0,0,,against his opponent.
+Dialogue: 0,0:00:34.72,0:00:37.47,Default,,0,0,0,,But I am never alone.
+Dialogue: 0,0:00:37.51,0:00:40.68,Default,,0,0,0,,For you... stand with me!
+Dialogue: 0,0:00:40.72,0:00:42.93,Default,,0,0,0,,[loud cheers]
+Dialogue: 0,0:00:44.52,0:00:47.23,Default,,0,0,0,,Megatron is my hero!
+Dialogue: 0,0:00:47.27,0:00:49.23,Default,,0,0,0,,{\i1}♪♪{\i0}
+Dialogue: 0,0:01:05.04,0:01:07.00,Default,,0,0,0,,♪ More than meets the eye ♪
+Dialogue: 0,0:01:09.12,0:01:12.04,Default,,0,0,0,,No! He's not your hero!
+Dialogue: 0,0:01:12.09,0:01:13.80,Default,,0,0,0,,How could you say that?
+Dialogue: 0,0:01:13.84,0:01:16.47,Default,,0,0,0,,We've lost friends
+Dialogue: 0,0:01:16.51,0:01:18.85,Default,,0,0,0,,He's ruined
+Dialogue: 0,0:01:18.89,0:01:21.27,Default,,0,0,0,,Really?
+Dialogue: 0,0:01:21.30,0:01:23.09,Default,,0,0,0,,e-everyone loved him.
+Dialogue: 0,0:01:23.14,0:01:25.06,Default,,0,0,0,,And the way he took down
+Dialogue: 0,0:01:25.10,0:01:27.73,Default,,0,0,0,,Whap! Bam! Wapow!
+Dialogue: 0,0:01:27.77,0:01:30.69,Default,,0,0,0,,Yes, he was
+Dialogue: 0,0:01:30.73,0:01:32.57,Default,,0,0,0,,But that's not the whole story.
+Dialogue: 0,0:01:32.61,0:01:34.53,Default,,0,0,0,,Focus on Megatron.
+Dialogue: 0,0:01:34.57,0:01:36.78,Default,,0,0,0,,Try to remember.
+Dialogue: 0,0:01:45.41,0:01:49.16,Default,,0,0,0,,[Megatron]
+Dialogue: 0,0:01:49.21,0:01:51.30,Default,,0,0,0,,Hear me!
+Dialogue: 0,0:01:51.33,0:01:53.83,Default,,0,0,0,,I used to fight in
+Dialogue: 0,0:01:53.88,0:01:57.93,Default,,0,0,0,,Now I fight for you!
+Dialogue: 0,0:01:57.97,0:02:01.43,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:02:01.47,0:02:04.43,Default,,0,0,0,,It is time we take control
+Dialogue: 0,0:02:05.26,0:02:07.76,Default,,0,0,0,,I see a future Cybertron
+Dialogue: 0,0:02:07.81,0:02:10.40,Default,,0,0,0,,for all Cybertronians!
+Dialogue: 0,0:02:10.44,0:02:14.24,Default,,0,0,0,,This is the beginning
+Dialogue: 0,0:02:14.27,0:02:16.40,Default,,0,0,0,,From this day forward,
+Dialogue: 0,0:02:16.44,0:02:18.40,Default,,0,0,0,,we stand together
+Dialogue: 0,0:02:18.44,0:02:21.28,Default,,0,0,0,,'til all are one!
+Dialogue: 0,0:02:21.32,0:02:23.32,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:02:23.37,0:02:26.00,Default,,0,0,0,,Yeah! Woo-hoo!
+Dialogue: 0,0:02:26.04,0:02:29.50,Default,,0,0,0,,Did Megatron really make
+Dialogue: 0,0:02:29.54,0:02:32.13,Default,,0,0,0,,No! That's the opposite
+Dialogue: 0,0:02:32.17,0:02:33.92,Default,,0,0,0,,But he was such a strong leader.
+Dialogue: 0,0:02:33.96,0:02:36.38,Default,,0,0,0,,He said he was
+Dialogue: 0,0:02:36.42,0:02:38.21,Default,,0,0,0,,And a lot of us
+Dialogue: 0,0:02:38.26,0:02:41.01,Default,,0,0,0,,But that was
+Dialogue: 0,0:02:41.05,0:02:42.22,Default,,0,0,0,,Before anyone realized
+Dialogue: 0,0:02:42.26,0:02:46.22,Default,,0,0,0,,Megatron's all-consuming thirst
+Dialogue: 0,0:02:46.26,0:02:48.10,Default,,0,0,0,,I just don't see
+Dialogue: 0,0:02:48.14,0:02:50.22,Default,,0,0,0,,so much good for everyone
+Dialogue: 0,0:02:50.27,0:02:51.94,Default,,0,0,0,,Even Optimus was with him!
+Dialogue: 0,0:02:51.98,0:02:55.40,Default,,0,0,0,,He was, until
+Dialogue: 0,0:02:55.44,0:02:57.32,Default,,0,0,0,,I need you to understand
+Dialogue: 0,0:02:57.36,0:02:59.11,Default,,0,0,0,,the real Megatron,
+Dialogue: 0,0:02:59.15,0:03:01.74,Default,,0,0,0,,see the monster he became.
+Dialogue: 0,0:03:01.78,0:03:03.66,Default,,0,0,0,,I'll try.
+Dialogue: 0,0:03:10.91,0:03:13.00,Default,,0,0,0,,[thunder of footsteps]
+Dialogue: 0,0:03:14.42,0:03:16.09,Default,,0,0,0,,There's too many of them.
+Dialogue: 0,0:03:16.13,0:03:17.92,Default,,0,0,0,,We should have brought
+Dialogue: 0,0:03:17.96,0:03:20.30,Default,,0,0,0,,I do not intend
+Dialogue: 0,0:03:20.34,0:03:22.05,Default,,0,0,0,,What if he won't listen?
+Dialogue: 0,0:03:22.09,0:03:24.43,Default,,0,0,0,,Megatron will listen to me.
+Dialogue: 0,0:03:26.30,0:03:28.85,Default,,0,0,0,,I am here to see Megatron.
+Dialogue: 0,0:03:28.89,0:03:31.85,Default,,0,0,0,,Megatron doesn't need
+Dialogue: 0,0:03:31.89,0:03:33.81,Default,,0,0,0,,I am not asking.
+Dialogue: 0,0:03:36.06,0:03:38.06,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:03:40.74,0:03:42.62,Default,,0,0,0,,[growls]
+Dialogue: 0,0:03:45.61,0:03:46.24,Default,,0,0,0,,Wow!
+Dialogue: 0,0:03:50.04,0:03:52.25,Default,,0,0,0,,Where is Megatron?
+Dialogue: 0,0:03:56.33,0:03:58.54,Default,,0,0,0,,[loud clang]
+Dialogue: 0,0:04:01.67,0:04:03.55,Default,,0,0,0,,What are you looking at,
+Dialogue: 0,0:04:03.59,0:04:06.22,Default,,0,0,0,,Uhh... huh?
+Dialogue: 0,0:04:06.26,0:04:07.26,Default,,0,0,0,,[clang]
+Dialogue: 0,0:04:10.64,0:04:12.85,Default,,0,0,0,,[fizzing]
+Dialogue: 0,0:04:16.48,0:04:19.28,Default,,0,0,0,,Oh look, the file clerk
+Dialogue: 0,0:04:19.31,0:04:21.86,Default,,0,0,0,,to list his latest grievances.
+Dialogue: 0,0:04:21.90,0:04:23.74,Default,,0,0,0,,Megatron!
+Dialogue: 0,0:04:23.78,0:04:25.87,Default,,0,0,0,,I know why you're here.
+Dialogue: 0,0:04:25.91,0:04:28.12,Default,,0,0,0,,You are wasting your time.
+Dialogue: 0,0:04:28.16,0:04:29.95,Default,,0,0,0,,It is never a waste of time
+Dialogue: 0,0:04:29.99,0:04:32.62,Default,,0,0,0,,to speak to an old friend.
+Dialogue: 0,0:04:32.66,0:04:36.66,Default,,0,0,0,,And what have you come to ask
+Dialogue: 0,0:04:36.71,0:04:38.30,Default,,0,0,0,,That he might consider embracing
+Dialogue: 0,0:04:38.33,0:04:40.75,Default,,0,0,0,,a peaceful way
+Dialogue: 0,0:04:40.80,0:04:43.34,Default,,0,0,0,,As we once dreamed.
+Dialogue: 0,0:04:43.38,0:04:45.34,Default,,0,0,0,,We tried it your way.
+Dialogue: 0,0:04:45.38,0:04:47.84,Default,,0,0,0,,Now is the time for action.
+Dialogue: 0,0:04:47.89,0:04:49.73,Default,,0,0,0,,You could still join me.
+Dialogue: 0,0:04:49.76,0:04:52.64,Default,,0,0,0,,We can accomplish
+Dialogue: 0,0:04:52.68,0:04:54.52,Default,,0,0,0,,Yes we can.
+Dialogue: 0,0:04:54.56,0:04:56.69,Default,,0,0,0,,But this is not the way.
+Dialogue: 0,0:04:56.73,0:05:00.57,Default,,0,0,0,,You understand what is at stake
+Dialogue: 0,0:05:00.61,0:05:02.45,Default,,0,0,0,,We want the same thing.
+Dialogue: 0,0:05:02.48,0:05:06.11,Default,,0,0,0,,No we do not!
+Dialogue: 0,0:05:06.15,0:05:09.11,Default,,0,0,0,,Think carefully,
+Dialogue: 0,0:05:09.16,0:05:10.87,Default,,0,0,0,,If I must,
+Dialogue: 0,0:05:10.91,0:05:13.04,Default,,0,0,0,,I will do this without you.
+Dialogue: 0,0:05:13.08,0:05:15.37,Default,,0,0,0,,And if you do not join us...
+Dialogue: 0,0:05:15.41,0:05:18.08,Default,,0,0,0,,you are against us.
+Dialogue: 0,0:05:18.12,0:05:20.33,Default,,0,0,0,,I will not join you.
+Dialogue: 0,0:05:20.38,0:05:22.76,Default,,0,0,0,,Then it will be war!
+Dialogue: 0,0:05:25.63,0:05:27.47,Default,,0,0,0,,What about you, scout?
+Dialogue: 0,0:05:27.51,0:05:29.47,Default,,0,0,0,,Will you join us?
+Dialogue: 0,0:05:30.43,0:05:31.39,Default,,0,0,0,,Never!
+Dialogue: 0,0:05:33.10,0:05:34.73,Default,,0,0,0,,I remember.
+Dialogue: 0,0:05:34.77,0:05:36.69,Default,,0,0,0,,I was so frightened of him.
+Dialogue: 0,0:05:36.73,0:05:38.40,Default,,0,0,0,,Eventually we all were.
+Dialogue: 0,0:05:38.44,0:05:40.19,Default,,0,0,0,,But I'm not scared of
+Dialogue: 0,0:05:40.23,0:05:42.48,Default,,0,0,0,,You should be.
+Dialogue: 0,0:05:42.52,0:05:45.86,Default,,0,0,0,,He was the one who...
+Dialogue: 0,0:05:45.90,0:05:47.74,Default,,0,0,0,,What?! Show me!
+Dialogue: 0,0:05:47.78,0:05:49.53,Default,,0,0,0,,You don't need to relive that.
+Dialogue: 0,0:05:49.57,0:05:51.99,Default,,0,0,0,,You don't even need
+Dialogue: 0,0:05:52.03,0:05:53.61,Default,,0,0,0,,Megatron...
+Dialogue: 0,0:05:53.66,0:05:55.58,Default,,0,0,0,,Megatron!
+Dialogue: 0,0:05:56.66,0:05:58.54,Default,,0,0,0,,Bee... no!
+Dialogue: 0,0:06:01.46,0:06:02.80,Default,,0,0,0,,I'm sorry Bee...
+Dialogue: 0,0:06:04.46,0:06:08.13,Default,,0,0,0,,Scout to base. I've found
+Dialogue: 0,0:06:10.97,0:06:14.31,Default,,0,0,0,,Megatron, I have activated
+Dialogue: 0,0:06:14.35,0:06:16.43,Default,,0,0,0,,When will we have
+Dialogue: 0,0:06:16.47,0:06:19.77,Default,,0,0,0,,Excellent.
+Dialogue: 0,0:06:19.81,0:06:21.44,Default,,0,0,0,,Very soon!
+Dialogue: 0,0:06:24.48,0:06:26.27,Default,,0,0,0,,[siren sounds]
+Dialogue: 0,0:06:26.32,0:06:28.03,Default,,0,0,0,,Intruder!
+Dialogue: 0,0:06:28.07,0:06:29.07,Default,,0,0,0,,I'm rust!
+Dialogue: 0,0:06:30.07,0:06:31.07,Default,,0,0,0,,Hiyah!
+Dialogue: 0,0:06:33.53,0:06:36.78,Default,,0,0,0,,Starscream,
+Dialogue: 0,0:06:37.37,0:06:40.46,Default,,0,0,0,,♪♪
+Dialogue: 0,0:06:40.50,0:06:44.46,Default,,0,0,0,,Why do I always have to
+Dialogue: 0,0:06:44.50,0:06:47.30,Default,,0,0,0,,Destroy Bumblebee!
+Dialogue: 0,0:06:51.93,0:06:53.85,Default,,0,0,0,,[screeching tires]
+Dialogue: 0,0:06:59.89,0:07:00.89,Default,,0,0,0,,[crash]
+Dialogue: 0,0:07:11.49,0:07:15.45,Default,,0,0,0,,Hold still you little
+Dialogue: 0,0:07:20.87,0:07:23.00,Default,,0,0,0,,Oh, what's wrong,
+Dialogue: 0,0:07:23.04,0:07:25.50,Default,,0,0,0,,Can't catch a little Bee?
+Dialogue: 0,0:07:25.54,0:07:27.46,Default,,0,0,0,,[engine roars]
+Dialogue: 0,0:07:28.55,0:07:29.51,Default,,0,0,0,,Uh-oh.
+Dialogue: 0,0:07:37.35,0:07:39.23,Default,,0,0,0,,Uhhh... ah!
+Dialogue: 0,0:07:40.56,0:07:42.48,Default,,0,0,0,,[loud crashes]
+Dialogue: 0,0:07:44.02,0:07:47.36,Default,,0,0,0,,I'm going to disassemble you.
+Dialogue: 0,0:07:47.40,0:07:50.03,Default,,0,0,0,,Piece by piece.
+Dialogue: 0,0:07:51.57,0:07:54.03,Default,,0,0,0,,Ahhhh!
+Dialogue: 0,0:07:54.07,0:07:55.99,Default,,0,0,0,,[groaning metal]
+Dialogue: 0,0:07:57.57,0:07:59.49,Default,,0,0,0,,[spluttering]
+Dialogue: 0,0:08:03.46,0:08:06.00,Default,,0,0,0,,Scout to base.
+Dialogue: 0,0:08:06.04,0:08:06.62,Default,,0,0,0,,Now!
+Dialogue: 0,0:08:10.17,0:08:12.26,Default,,0,0,0,,Target acquired.
+Dialogue: 0,0:08:24.10,0:08:26.52,Default,,0,0,0,,[evil laughter]
+Dialogue: 0,0:08:27.56,0:08:29.56,Default,,0,0,0,,Mission accomplished.
+Dialogue: 0,0:08:29.61,0:08:31.53,Default,,0,0,0,,[groans]
+Dialogue: 0,0:08:33.32,0:08:36.53,Default,,0,0,0,,-Leave us.
+Dialogue: 0,0:08:36.57,0:08:39.53,Default,,0,0,0,,This scout poses
+Dialogue: 0,0:08:41.62,0:08:43.16,Default,,0,0,0,,You didn't bring me all
+Dialogue: 0,0:08:43.20,0:08:46.20,Default,,0,0,0,,just to push me off
+Dialogue: 0,0:08:46.25,0:08:48.21,Default,,0,0,0,,You show no fear.
+Dialogue: 0,0:08:48.25,0:08:51.46,Default,,0,0,0,,You would have made
+Dialogue: 0,0:08:51.50,0:08:55.17,Default,,0,0,0,,I made my choice a long ago
+Dialogue: 0,0:08:55.22,0:08:56.55,Default,,0,0,0,,Yes...
+Dialogue: 0,0:08:56.59,0:08:58.59,Default,,0,0,0,,And look what your noble leader
+Dialogue: 0,0:08:58.64,0:09:00.48,Default,,0,0,0,,has done to our world.
+Dialogue: 0,0:09:00.51,0:09:04.10,Default,,0,0,0,,This was your war!
+Dialogue: 0,0:09:04.14,0:09:06.68,Default,,0,0,0,,Optimus had his chance.
+Dialogue: 0,0:09:06.73,0:09:09.48,Default,,0,0,0,,And this war cannot continue.
+Dialogue: 0,0:09:09.52,0:09:11.19,Default,,0,0,0,,Then end it!
+Dialogue: 0,0:09:11.23,0:09:12.98,Default,,0,0,0,,I will.
+Dialogue: 0,0:09:13.03,0:09:15.37,Default,,0,0,0,,The allspark,
+Dialogue: 0,0:09:15.40,0:09:17.86,Default,,0,0,0,,to both Autobots
+Dialogue: 0,0:09:17.91,0:09:21.66,Default,,0,0,0,,will bring new life
+Dialogue: 0,0:09:21.70,0:09:22.62,Default,,0,0,0,,What?!
+Dialogue: 0,0:09:22.66,0:09:25.25,Default,,0,0,0,,I will use vector sigma
+Dialogue: 0,0:09:25.29,0:09:27.46,Default,,0,0,0,,to reprogram the allspark
+Dialogue: 0,0:09:27.50,0:09:30.00,Default,,0,0,0,,and create a civilization
+Dialogue: 0,0:09:30.04,0:09:32.67,Default,,0,0,0,,of Decepticons.
+Dialogue: 0,0:09:32.71,0:09:34.46,Default,,0,0,0,,Finally...
+Dialogue: 0,0:09:34.51,0:09:36.93,Default,,0,0,0,,All will be one!
+Dialogue: 0,0:09:36.97,0:09:39.35,Default,,0,0,0,,Optimus will never let
+Dialogue: 0,0:09:39.39,0:09:41.98,Default,,0,0,0,,Optimus will never know,
+Dialogue: 0,0:09:42.01,0:09:44.97,Default,,0,0,0,,because you will never
+Dialogue: 0,0:09:45.02,0:09:47.15,Default,,0,0,0,,what you've seen.
+Dialogue: 0,0:09:47.18,0:09:49.72,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:09:49.77,0:09:51.90,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:09:55.69,0:09:57.98,Default,,0,0,0,,He... he tore out
+Dialogue: 0,0:09:58.03,0:09:59.99,Default,,0,0,0,,I knew he did that to you.
+Dialogue: 0,0:10:00.03,0:10:02.32,Default,,0,0,0,,But watching
+Dialogue: 0,0:10:02.37,0:10:05.21,Default,,0,0,0,,It's all right.
+Dialogue: 0,0:10:05.24,0:10:07.03,Default,,0,0,0,,It was horrible.
+Dialogue: 0,0:10:07.08,0:10:10.25,Default,,0,0,0,,Yeah but, Megatron may have
+Dialogue: 0,0:10:10.29,0:10:12.58,Default,,0,0,0,,but he can't keep me
+Dialogue: 0,0:10:12.63,0:10:14.05,Default,,0,0,0,,I love to talk.
+Dialogue: 0,0:10:14.09,0:10:15.97,Default,,0,0,0,,Talk, talk, talk,
+Dialogue: 0,0:10:16.00,0:10:19.05,Default,,0,0,0,,Talk, talk, talk...
+Dialogue: 0,0:10:19.09,0:10:20.93,Default,,0,0,0,,Look at me talking.
+Dialogue: 0,0:10:20.97,0:10:22.97,Default,,0,0,0,,[Windblade laughs]
+Dialogue: 0,0:10:23.01,0:10:24.93,Default,,0,0,0,,Shut... up!
+Dialogue: 0,0:10:24.97,0:10:27.31,Default,,0,0,0,,Talk, talk, talk, talk!
+Dialogue: 0,0:10:27.35,0:10:30.19,Default,,0,0,0,,I can't believe I ever called
